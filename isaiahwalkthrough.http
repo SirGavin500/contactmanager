@@ -1,0 +1,6 @@
+@isaiahwalkthrough_HostAddress = http://localhost:5171
+
+GET {{isaiahwalkthrough_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
